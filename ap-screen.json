@@ -1,83 +1,83 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-16",
   "rows": [
     {
       "name": "페트로브라스(ADR)",
       "ticker": "PBR",
       "troySector": "Oil & Gas Integrated",
-      "downsideVol": -1.8318399882758618,
-      "rs20d": -14.033152255294024,
-      "priceVs20w": -21.875784505698636,
-      "epsEstimate3m": 17.970999770097006,
-      "epsGrowth2728": -12.071827649586849
+      "downsideVol": -1.8085059593277308,
+      "rs20d": -13.03847681185325,
+      "priceVs20w": -19.493778581303822,
+      "epsEstimate3m": 16.51757057290744,
+      "epsGrowth2728": -12.69164883283992
     },
     {
       "name": "워터스",
       "ticker": "WAT",
       "troySector": "Life Science Tools & Instruments",
-      "downsideVol": -1.4258259043828134,
-      "rs20d": -0.3072242587319862,
-      "priceVs20w": 6.252032089137494,
-      "epsEstimate3m": -0.006302100647696623,
-      "epsGrowth2728": 12.391162267320171
+      "downsideVol": -1.4134270206328132,
+      "rs20d": 6.789996564734602,
+      "priceVs20w": 14.778797752312279,
+      "epsEstimate3m": 0.00038176186616357564,
+      "epsGrowth2728": 12.521056318629569
     },
     {
       "name": "쇼피파이",
       "ticker": "SHOP",
       "troySector": "E-commerce Platform",
-      "downsideVol": -2.7858588453730158,
-      "rs20d": 9.87876411207893,
-      "priceVs20w": 9.260890183591886,
-      "epsEstimate3m": -1.4177571427418265,
-      "epsGrowth2728": 31.90298347208163
+      "downsideVol": -2.785514595176,
+      "rs20d": 18.576492736888504,
+      "priceVs20w": 18.005147734365636,
+      "epsEstimate3m": -1.4589629481567323,
+      "epsGrowth2728": 31.92380930522586
     },
     {
       "name": "알파벳 A",
       "ticker": "GOOGL",
       "troySector": "AI Hyperscalers",
-      "downsideVol": -1.4834894861374044,
-      "rs20d": -9.99329914792153,
-      "priceVs20w": -16.363353554207507,
-      "epsEstimate3m": -1.0340426990037976,
-      "epsGrowth2728": -0.46552833326176746
+      "downsideVol": -1.491104593923664,
+      "rs20d": -5.067801566843899,
+      "priceVs20w": -11.104724316032744,
+      "epsEstimate3m": -1.116171318636238,
+      "epsGrowth2728": -0.39625423812428906
     },
     {
       "name": "가이드와이어 소프트웨어",
       "ticker": "GWRE",
       "troySector": "Software - Application",
-      "downsideVol": -2.8571661415925926,
-      "rs20d": -18.780075659263893,
-      "priceVs20w": -18.755196579166157,
-      "epsEstimate3m": 29.324940593196786,
-      "epsGrowth2728": 25.74132113637077
+      "downsideVol": -2.8259345383455883,
+      "rs20d": -10.259942373780284,
+      "priceVs20w": -13.209743120791428,
+      "epsEstimate3m": 26.36503645566659,
+      "epsGrowth2728": 24.3630349313661
     },
     {
       "name": "인튜이티브 서지컬",
       "ticker": "ISRG",
       "troySector": "Surgical Equipment & Robotics",
-      "downsideVol": -1.6554446155348839,
-      "rs20d": -8.461206968839164,
-      "priceVs20w": -0.4431807645949748,
-      "epsEstimate3m": 3.3703653885551472,
-      "epsGrowth2728": 11.644090031631713
+      "downsideVol": -1.6644775380155041,
+      "rs20d": -5.4258759056354915,
+      "priceVs20w": 4.882873878840011,
+      "epsEstimate3m": 3.3549030603904093,
+      "epsGrowth2728": 11.710608276180281
     },
     {
       "name": "템퍼스 AI",
       "ticker": "TEM",
       "troySector": "Liquid Biopsy",
-      "downsideVol": -3.379918100478262,
-      "rs20d": -27.46080558857359,
-      "priceVs20w": -15.248039966591854,
-      "epsEstimate3m": -64.90829243822901,
-      "epsGrowth2728": 3953.0197604922073
+      "downsideVol": -3.355465628656935,
+      "rs20d": -7.9772984121254105,
+      "priceVs20w": -7.461941206545985,
+      "epsEstimate3m": -90.71233268014704,
+      "epsGrowth2728": 15005.200936858046
     },
     {
       "name": "랄프 로렌",
       "ticker": "RL",
       "troySector": "Apparel and Accessories",
-      "downsideVol": -1.582266802069767,
-      "rs20d": -0.04093238597410176,
-      "priceVs20w": 4.388769602623088,
+      "downsideVol": -1.5869354096717554,
+      "rs20d": 1.380440066897748,
+      "priceVs20w": 8.113291087478247,
       "epsEstimate3m": 1.4981608312405703,
       "epsGrowth2728": 10.58821720853522
     },
@@ -85,75 +85,75 @@
       "name": "에스티 로더",
       "ticker": "EL",
       "troySector": "Cosmetics",
-      "downsideVol": -2.0555083787903223,
-      "rs20d": -1.221603376046576,
-      "priceVs20w": 7.99901063566657,
-      "epsEstimate3m": 22.84464620096408,
-      "epsGrowth2728": 28.88906652196374
+      "downsideVol": -2.031422471919999,
+      "rs20d": 0.9376262793192147,
+      "priceVs20w": 7.942192096175993,
+      "epsEstimate3m": 23.302690200981196,
+      "epsGrowth2728": 29.105567621839356
     },
     {
       "name": "이베이",
       "ticker": "EBAY",
       "troySector": "E-commerce Platform",
-      "downsideVol": -1.6999651424601774,
-      "rs20d": -12.085890786230225,
-      "priceVs20w": -5.575447113042165,
-      "epsEstimate3m": 2.3283725328342513,
-      "epsGrowth2728": 11.952638243619603
+      "downsideVol": -1.7015658491052632,
+      "rs20d": -14.663963480394393,
+      "priceVs20w": -4.182091898084572,
+      "epsEstimate3m": 2.317374115451132,
+      "epsGrowth2728": 11.952201031783826
     },
     {
       "name": "액센추어",
       "ticker": "ACN",
       "troySector": "IT Consulting",
-      "downsideVol": -2.3106411665200004,
-      "rs20d": -4.408890229928886,
-      "priceVs20w": 12.802596636175867,
-      "epsEstimate3m": 8.178913407084181,
-      "epsGrowth2728": 6.6141001602440195
+      "downsideVol": -2.316970584492188,
+      "rs20d": -7.681384003040026,
+      "priceVs20w": 7.350000364474862,
+      "epsEstimate3m": 7.912909629316851,
+      "epsGrowth2728": 6.48308612413731
     },
     {
       "name": "타겟",
       "ticker": "TGT",
       "troySector": "General Merchandise & Discount Retail",
-      "downsideVol": -1.3927578889305088,
-      "rs20d": 2.1131313071294455,
-      "priceVs20w": 3.234643611139054,
-      "epsEstimate3m": 2.607618243186854,
-      "epsGrowth2728": -1.9929093355286165
+      "downsideVol": -1.3985947732816668,
+      "rs20d": 1.7802426828096518,
+      "priceVs20w": 6.4295593238114845,
+      "epsEstimate3m": 2.587345174867605,
+      "epsGrowth2728": -2.0675344278821823
     },
     {
       "name": "쉘(ADR)",
       "ticker": "SHEL",
       "troySector": "Oil & Gas Integrated",
-      "downsideVol": -1.2680447728240738,
-      "rs20d": -6.097823903939014,
-      "priceVs20w": -4.232697471556957,
-      "epsEstimate3m": 22.93995877739141,
-      "epsGrowth2728": -14.171538464829649
+      "downsideVol": -1.2800078279357798,
+      "rs20d": -8.072824287058221,
+      "priceVs20w": -2.9276980214147486,
+      "epsEstimate3m": 22.382996002391607,
+      "epsGrowth2728": -14.690461657589548
     },
     {
       "name": "고대디",
       "ticker": "GDDY",
       "troySector": "Software - Application",
-      "downsideVol": -2.4772200493719,
-      "rs20d": -8.43941686084998,
-      "priceVs20w": 1.350519070354128,
-      "epsEstimate3m": 1.368440886195244,
-      "epsGrowth2728": 21.418027599376913
+      "downsideVol": -2.482574368710743,
+      "rs20d": -4.779307090899043,
+      "priceVs20w": 3.82192613633463,
+      "epsEstimate3m": 2.4646861509748526,
+      "epsGrowth2728": 22.84080944899653
     },
     {
       "name": "DOCU",
       "ticker": "DOCU",
       "troySector": "Software - Application",
-      "downsideVol": -2.2075405226771654,
-      "rs20d": 2.2333025454247313,
-      "priceVs20w": 13.821364078344223,
-      "epsEstimate3m": -0.4694589064516922,
-      "epsGrowth2728": 10.589851901041026
+      "downsideVol": -2.1857193178125,
+      "rs20d": 6.545501985872759,
+      "priceVs20w": 15.110165693186595,
+      "epsEstimate3m": -0.2877698117672728,
+      "epsGrowth2728": 10.509476277454482
     }
   ],
   "subSectors": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-16",
     "headers": [
       "섹터명",
       "시총비중",
@@ -169,1046 +169,1046 @@
       "3개월 등수"
     ],
     "benchmark": [
-      -3.164291647319517,
-      -3.1698778120957782,
-      -6.9310252585092496,
-      -8.753679357205634,
-      -7.4837547157713065
+      -3.9127492264199315,
+      -5.771727840298646,
+      -4.992161337376633,
+      -9.57515591355359,
+      -10.181563091265822
     ],
     "rows": [
       {
         "sector": "Cyber Security",
         "values": [
-          1.1713777542404251,
-          -4.85405534315364,
-          11.29659470802663,
-          25.547199058141658,
-          24.561004001520658,
-          27.250717160238025,
-          128,
-          2,
+          1.2262927303984463,
+          2.0758667861261237,
+          13.118612675201401,
+          31.950183548395028,
+          32.041581904326414,
+          30.27668746933073,
+          27,
           1,
-          5,
-          5
+          1,
+          2,
+          3
         ]
       },
       {
-        "sector": "Obesity Pharmaceuticals & Therapeutics",
+        "sector": "Quantum Computing",
         "values": [
-          1.6684466941712546,
-          5.96428671394248,
-          9.303883880122187,
-          19.06272549865774,
-          33.53419415980785,
-          27.87559433475354,
-          11,
+          0.02939014635735228,
+          -2.678036621617086,
+          8.569420925755189,
+          30.652151811383522,
+          10.094037242178022,
+          -20.351310519341947,
+          103,
           8,
           2,
-          1,
-          4
+          45,
+          129
         ]
       },
       {
-        "sector": "HVAC, Air Controls",
+        "sector": "Independent Power Producers",
         "values": [
-          0.3002738641264452,
-          7.546459024657503,
-          11.150108973928441,
-          17.510698529295265,
-          12.966499044979463,
-          11.68483922980662,
-          7,
-          3,
-          3,
-          44,
-          45
-        ]
-      },
-      {
-        "sector": "Sports & Entertainment",
-        "values": [
-          0.4063946328344178,
-          7.843856047567932,
-          10.508940557032675,
-          15.546309852776819,
-          25.300951360427714,
-          23.141400451975603,
-          6,
-          5,
-          4,
-          4,
-          10
-        ]
-      },
-      {
-        "sector": "BNPL",
-        "values": [
-          0.03541661955837991,
-          7.8736110163250554,
-          10.270479752735861,
-          13.55228271917862,
-          14.358354891370851,
-          20.80079069611508,
-          5,
-          6,
-          5,
-          35,
-          13
-        ]
-      },
-      {
-        "sector": "Cruise Lines",
-        "values": [
-          0.19458150184776385,
-          4.1400226932993505,
-          9.131352528598214,
-          12.702454289662047,
-          27.620215840590067,
-          37.503962143623696,
-          19,
-          11,
+          0.15259014355169004,
+          6.874730159212961,
+          9.375678010144295,
+          16.476217153323347,
+          22.59010256604824,
+          18.13568898865049,
           6,
           3,
-          2
-        ]
-      },
-      {
-        "sector": "Electronic Gaming & Multimedia",
-        "values": [
-          0.35989435684938553,
-          8.450505782547124,
-          7.541345118188925,
-          12.676653774565006,
-          18.75772639392079,
-          23.29324876464295,
+          3,
           4,
-          13,
-          7,
-          14,
-          9
-        ]
-      },
-      {
-        "sector": "Immunology & Immunotherapy",
-        "values": [
-          0.24827428623369557,
-          -3.615583914297482,
-          4.198486002845813,
-          11.750877654331749,
-          19.282921424530187,
-          12.346383429828578,
-          118,
-          29,
-          8,
-          13,
-          39
+          22
         ]
       },
       {
         "sector": "Biotechnology",
         "values": [
-          0.8935771789216932,
-          -1.6059265879798335,
-          3.2252979031257456,
-          11.608633539062152,
-          20.277109174754848,
-          7.758878062774565,
-          91,
-          37,
-          9,
-          9,
-          63
+          0.9031357946414001,
+          3.7498731519164052,
+          4.881570293426297,
+          16.3730182090144,
+          20.458767448795722,
+          13.717163534965515,
+          17,
+          21,
+          4,
+          5,
+          35
         ]
       },
       {
-        "sector": "China Internet Platforms",
+        "sector": "Obesity Pharmaceuticals & Therapeutics",
         "values": [
-          0.4943993042237923,
-          10.569246387085485,
-          5.24039533470847,
-          11.424657739988897,
-          6.608606347249801,
-          9.853254037194603,
-          1,
-          20,
+          1.6365024016720746,
+          5.583989825857216,
+          8.608831912367009,
+          15.83165261629398,
+          32.953904095311145,
+          21.59706715364417,
           10,
-          69,
-          52
-        ]
-      },
-      {
-        "sector": "mRNA & RNA Pharmaceuticals & Therapeutics",
-        "values": [
-          0.17442481588743894,
-          -3.969292380569922,
-          3.2414356549967605,
-          11.121926993871146,
-          -7.25612411736587,
-          -7.0527322274446576,
-          124,
-          36,
-          11,
-          118,
-          105
-        ]
-      },
-      {
-        "sector": "Travel Services",
-        "values": [
-          0.21420957955144362,
-          9.550983292688786,
-          9.665683940125202,
-          11.083288025798643,
-          16.12550998294555,
-          16.47928650862559,
-          3,
           7,
-          12,
-          24,
-          22
+          5,
+          1,
+          11
         ]
       },
       {
-        "sector": "Water Utilities",
+        "sector": "Cloud & Data Infrastructure",
         "values": [
-          0.07587103846658635,
-          2.4855422266690574,
-          2.058598628365127,
-          11.040020082164592,
-          14.398167650563721,
-          14.89436790447255,
-          24,
-          52,
-          13,
-          34,
-          27
-        ]
-      },
-      {
-        "sector": "Restaurants",
-        "values": [
-          0.6222951014003966,
-          1.1972916555343494,
-          3.6452876906888476,
-          10.697844534209954,
-          17.29788591560475,
-          19.36647330556297,
-          34,
-          33,
+          0.27516943445510067,
+          4.152834065628053,
+          10.588175514238118,
+          15.724793195213227,
+          4.634014354683947,
+          -2.0139682861677,
           14,
-          20,
-          17
+          2,
+          6,
+          73,
+          98
         ]
       },
       {
-        "sector": "Advertising Agencies",
+        "sector": "HVAC, Air Controls",
         "values": [
-          0.23007625623213615,
-          6.701205748437323,
-          8.117210280470044,
-          10.408785111407271,
-          30.956892713134042,
-          27.1337310105466,
-          9,
+          0.30168998355481885,
+          -0.28706551366721733,
+          9.35147392694724,
+          15.709554077708221,
+          13.636134536133627,
+          9.99081913794746,
+          63,
+          4,
+          7,
+          20,
+          54
+        ]
+      },
+      {
+        "sector": "Immunology & Immunotherapy",
+        "values": [
+          0.24802134482916116,
+          0.42374393669637467,
+          -2.4826066016852777,
+          15.674399315061581,
+          17.18462465975924,
+          14.053849716865797,
+          49,
+          109,
+          8,
           12,
+          34
+        ]
+      },
+      {
+        "sector": "Memory & Storage",
+        "values": [
+          2.3631827563914705,
+          7.725746024740521,
+          8.815731080397683,
+          13.721479173358219,
+          -7.611036478236233,
+          -25.67417919267687,
+          4,
+          6,
+          9,
+          120,
+          134
+        ]
+      },
+      {
+        "sector": "Liquid Biopsy",
+        "values": [
+          0.126250504721361,
+          3.7061776285752357,
+          3.654301390393011,
+          12.331323808610705,
+          2.6284343965144896,
+          2.871105499924409,
+          18,
+          36,
+          10,
+          86,
+          77
+        ]
+      },
+      {
+        "sector": "Electronic Gaming & Multimedia",
+        "values": [
+          0.3531202331410954,
+          -1.4839802289332238,
+          4.289981304416179,
+          12.276341869915285,
+          13.113044649019622,
+          18.90146542378336,
+          86,
+          29,
+          11,
+          23,
+          18
+        ]
+      },
+      {
+        "sector": "Sports & Entertainment",
+        "values": [
+          0.3980216207977001,
+          1.846034532310925,
+          8.910469974115731,
+          12.040962251192955,
+          20.229401355482647,
+          20.48587051162961,
+          29,
+          5,
+          12,
+          7,
+          16
+        ]
+      },
+      {
+        "sector": "Network Equipment",
+        "values": [
+          1.206166234603549,
+          6.01325902415788,
+          8.351716886058625,
+          12.013700138178951,
+          8.595155314412539,
+          0.1859193973614004,
+          8,
+          9,
+          13,
+          52,
+          91
+        ]
+      },
+      {
+        "sector": "Electronic Manufacturing Services",
+        "values": [
+          0.09447943121608533,
+          12.517456477132495,
+          6.78695559134157,
+          11.925007435560486,
+          -0.15927317584406575,
+          -15.809376384691232,
+          1,
+          11,
+          14,
+          98,
+          123
+        ]
+      },
+      {
+        "sector": "Developer Tools & Observability",
+        "values": [
+          0.14840125497583725,
+          1.5027960450164635,
+          0.9907855667417809,
+          10.438541866384954,
+          -7.298191118238984,
+          1.1457399356223474,
+          33,
+          61,
           15,
-          2,
-          6
+          119,
+          88
         ]
       },
       {
         "sector": "Defense & Security",
         "values": [
-          0.9798347946205367,
-          4.873141977292972,
-          11.128006156814896,
-          10.39761782319003,
-          15.367086904282324,
-          7.964488893349275,
-          15,
-          4,
+          0.955997537102778,
+          -0.07564244086877281,
+          6.503658330323625,
+          10.091294106618776,
+          12.497277705092646,
+          9.308132996733153,
+          56,
+          12,
           16,
-          27,
-          62
+          28,
+          58
         ]
       },
       {
-        "sector": "Lodging",
+        "sector": "mRNA & RNA Pharmaceuticals & Therapeutics",
         "values": [
-          0.3822363545452455,
-          4.460853962181199,
-          4.350800848647085,
-          10.192544840078533,
-          20.600614479695434,
-          29.418496435760368,
+          0.16806102382050805,
+          -4.28285020915432,
+          -3.0121119318599843,
+          9.8362105790335,
+          -10.422584787132283,
+          -11.197525880291137,
+          127,
+          115,
           17,
-          27,
-          17,
-          8,
-          3
+          128,
+          117
         ]
       },
       {
-        "sector": "Digital Media & Platforms",
+        "sector": "Ophthalmology Pharmaceuticals & Therapeutics",
         "values": [
-          0.4949913347528233,
-          4.891730963004159,
-          5.7581876606591305,
-          9.94813585898381,
-          1.2576144835548697,
-          5.309010461501074,
-          14,
-          17,
+          0.020742509312688794,
+          7.507297978117533,
+          2.081862026820891,
+          9.20418434626631,
+          20.048645001174926,
+          74.55819585914108,
+          5,
+          52,
           18,
-          93,
-          72
-        ]
-      },
-      {
-        "sector": "IT Consulting",
-        "values": [
-          0.6342042688678808,
-          0.7276781049961656,
-          4.918844661766853,
-          9.884292006641882,
-          20.756332943428156,
-          26.77393972635692,
-          40,
-          23,
-          19,
-          7,
-          7
-        ]
-      },
-      {
-        "sector": "Airlines",
-        "values": [
-          0.20872307100519655,
-          7.060494394266559,
-          4.747511850925424,
-          9.1043794189701,
-          16.744310693381024,
-          12.093049271705459,
           8,
-          24,
-          20,
-          23,
-          41
+          1
         ]
       },
       {
         "sector": "Muscle & Neuromuscular Pharmaceuticals & Therapeutics",
         "values": [
-          0.024477362409665172,
-          -6.604836059293461,
-          -4.5316987470569,
-          9.042042246426208,
-          17.48896910649218,
-          0.21120127595909421,
+          0.024103711455302275,
+          -2.308506450759984,
+          -8.302805144014137,
+          8.916727696427662,
+          12.104974696028615,
+          2.4646326254003093,
+          99,
           135,
-          126,
-          21,
-          18,
-          83
-        ]
-      },
-      {
-        "sector": "Quantum Computing",
-        "values": [
-          0.02814459197011089,
-          -2.7153091834655085,
-          26.70828922557219,
-          9.04036804152809,
-          -0.8219630099216113,
-          -25.30539899311358,
-          110,
-          1,
-          22,
-          97,
-          133
-        ]
-      },
-      {
-        "sector": "Logistics",
-        "values": [
-          0.2987942095659064,
-          -0.8132110623209843,
-          2.006972799428719,
-          8.86966036117135,
-          14.129855787087697,
-          15.58852554036031,
-          74,
-          54,
-          23,
-          36,
-          26
-        ]
-      },
-      {
-        "sector": "Auto & Truck Dealerships",
-        "values": [
-          0.15137748373492993,
-          6.416333650864436,
-          3.0189956963437625,
-          8.831317123164883,
-          17.45469859504314,
-          9.807639218129271,
-          10,
-          38,
-          24,
           19,
-          53
-        ]
-      },
-      {
-        "sector": "Independent Power Producers",
-        "values": [
-          0.1431356568032407,
-          -0.5303708343587177,
-          9.226625593999415,
-          8.647194300275618,
-          13.42043200194416,
-          8.210469504678175,
-          70,
-          9,
-          25,
-          43,
-          61
-        ]
-      },
-      {
-        "sector": "Paints & Coatings",
-        "values": [
-          0.15369476323966105,
-          0.08058674033432078,
-          2.0156516248728495,
-          8.421283857544893,
-          17.587117930417783,
-          19.497533874587226,
-          57,
-          53,
-          26,
-          17,
-          16
-        ]
-      },
-      {
-        "sector": "Traditional Media & Content",
-        "values": [
-          0.15136988129639498,
-          4.664239621622224,
-          5.239031690032691,
-          8.332384616138267,
-          19.67962815906381,
-          14.645580030777683,
-          16,
-          21,
-          27,
-          12,
-          28
-        ]
-      },
-      {
-        "sector": "Insurance Brokers",
-        "values": [
-          0.36544320321723744,
-          0.21122949293098658,
-          -1.4427700402264154,
-          8.309302048764666,
-          19.751219984680326,
-          19.812103409323413,
-          54,
-          103,
-          28,
-          11,
-          15
-        ]
-      },
-      {
-        "sector": "Environmental & Facilities Services",
-        "values": [
-          0.04298391438727944,
-          1.0445466634770972,
-          4.52404852477536,
-          8.250626093527458,
-          19.845883839237977,
-          12.749870603103142,
-          36,
-          26,
-          29,
-          10,
-          36
-        ]
-      },
-      {
-        "sector": "Telecom Services",
-        "values": [
-          1.0694690925181916,
-          4.388573429781594,
-          2.9933432352168055,
-          8.098651545681468,
-          11.62584440393315,
-          4.750427287007786,
-          18,
-          39,
           30,
+          82
+        ]
+      },
+      {
+        "sector": "BNPL",
+        "values": [
+          0.03550185024943306,
+          5.746515260999052,
+          4.293093673771109,
+          8.899105404463414,
+          15.608096168685936,
+          22.204388468829094,
+          9,
+          28,
+          20,
+          15,
+          10
+        ]
+      },
+      {
+        "sector": "Optical & Interconnect Components",
+        "values": [
+          0.6086646375121052,
+          4.073805482888915,
+          2.1198414582705216,
+          8.358801937493032,
+          -2.6393719788895598,
+          -12.129335528104534,
+          15,
           50,
+          21,
+          104,
+          119
+        ]
+      },
+      {
+        "sector": "Life Science Tools & Instruments",
+        "values": [
+          0.8471445694774621,
+          4.9207948949320235,
+          5.443778759234452,
+          8.198684090234543,
+          9.878440722298121,
+          12.333948312785193,
+          12,
+          18,
+          22,
+          47,
+          41
+        ]
+      },
+      {
+        "sector": "China Internet Platforms",
+        "values": [
+          0.48402811379673166,
+          2.088113940287817,
+          4.444419285590806,
+          8.014258106451532,
+          4.347403982776365,
+          4.072614159587495,
+          26,
+          26,
+          23,
+          78,
           73
+        ]
+      },
+      {
+        "sector": "AI Servers & Systems",
+        "values": [
+          0.28899887485595643,
+          1.247212349861071,
+          3.922215265767637,
+          7.891815684475478,
+          -10.027103284056738,
+          -13.65183351487671,
+          37,
+          32,
+          24,
+          126,
+          120
+        ]
+      },
+      {
+        "sector": "Water Utilities",
+        "values": [
+          0.0750831198547654,
+          1.6108627628314887,
+          3.6728917738372613,
+          7.489210061865115,
+          11.372828820436942,
+          17.20122275509689,
+          30,
+          35,
+          25,
+          37,
+          24
+        ]
+      },
+      {
+        "sector": "Digital Media & Platforms",
+        "values": [
+          0.4844258947671974,
+          2.5646425174697174,
+          3.4799402746771513,
+          7.35185978518289,
+          -0.11656984913163138,
+          6.896575262487847,
+          25,
+          38,
+          26,
+          97,
+          68
+        ]
+      },
+      {
+        "sector": "Contract Research Organizations (CROs)",
+        "values": [
+          0.10921601263239307,
+          4.761546568318176,
+          4.258299069867233,
+          7.232890034170492,
+          16.756015445529194,
+          20.79989249175901,
+          13,
+          30,
+          27,
+          13,
+          14
+        ]
+      },
+      {
+        "sector": "E-commerce Platform",
+        "values": [
+          0.4696090877872018,
+          2.9202553403311016,
+          5.988254896507517,
+          6.8356231364303355,
+          1.2494706160775304,
+          4.594107543094683,
+          22,
+          14,
+          28,
+          91,
+          71
+        ]
+      },
+      {
+        "sector": "IT Consulting",
+        "values": [
+          0.6129580358325539,
+          -3.9279540087229114,
+          2.7002543697541737,
+          6.366546966067843,
+          10.548574869361948,
+          26.99269351626682,
+          121,
+          43,
+          29,
+          43,
+          4
+        ]
+      },
+      {
+        "sector": "Engineering & Construction",
+        "values": [
+          0.42019747965561205,
+          1.0641863781389427,
+          -0.10934167518477089,
+          6.286337825496369,
+          11.761359944717064,
+          2.8439987811804235,
+          41,
+          80,
+          30,
+          35,
+          78
         ]
       }
     ],
     "rankings": [
       {
-        "sector": "China Internet Platforms",
-        "rank1m": 10
-      },
-      {
-        "sector": "China Auto Manufacturers",
-        "rank1m": 94
-      },
-      {
-        "sector": "Travel Services",
-        "rank1m": 12
-      },
-      {
-        "sector": "Electronic Gaming & Multimedia",
-        "rank1m": 7
-      },
-      {
-        "sector": "BNPL",
-        "rank1m": 5
-      },
-      {
-        "sector": "Sports & Entertainment",
-        "rank1m": 4
-      },
-      {
-        "sector": "HVAC, Air Controls",
-        "rank1m": 3
-      },
-      {
-        "sector": "Airlines",
-        "rank1m": 20
-      },
-      {
-        "sector": "Advertising Agencies",
-        "rank1m": 15
-      },
-      {
-        "sector": "Auto & Truck Dealerships",
-        "rank1m": 24
-      },
-      {
-        "sector": "Obesity Pharmaceuticals & Therapeutics",
-        "rank1m": 2
-      },
-      {
-        "sector": "Casino Resorts",
-        "rank1m": 38
-      },
-      {
-        "sector": "E-commerce Platform",
-        "rank1m": 54
-      },
-      {
-        "sector": "Digital Media & Platforms",
-        "rank1m": 18
-      },
-      {
-        "sector": "Defense & Security",
-        "rank1m": 16
-      },
-      {
-        "sector": "Traditional Media & Content",
-        "rank1m": 27
-      },
-      {
-        "sector": "Lodging",
-        "rank1m": 17
-      },
-      {
-        "sector": "Telecom Services",
-        "rank1m": 30
-      },
-      {
-        "sector": "Cruise Lines",
-        "rank1m": 6
-      },
-      {
-        "sector": "Financial Brokerage",
-        "rank1m": 99
-      },
-      {
-        "sector": "Delivery Platform",
-        "rank1m": 86
-      },
-      {
-        "sector": "AI Hyperscalers",
-        "rank1m": 83
-      },
-      {
-        "sector": "Pharmaceutical Distribution",
-        "rank1m": 35
-      },
-      {
-        "sector": "Water Utilities",
-        "rank1m": 13
-      },
-      {
-        "sector": "Medical Devices",
-        "rank1m": 46
-      },
-      {
-        "sector": "OLED",
-        "rank1m": 106
-      },
-      {
-        "sector": "Aerospace & Aviation",
-        "rank1m": 61
-      },
-      {
-        "sector": "Stock & Derivatives Exchanges",
-        "rank1m": 31
-      },
-      {
-        "sector": "Specialty Retail",
-        "rank1m": 66
-      },
-      {
-        "sector": "REITs",
-        "rank1m": 40
-      },
-      {
-        "sector": "Network Equipment",
-        "rank1m": 80
-      },
-      {
-        "sector": "Compute Semiconductors & IP",
-        "rank1m": 131
-      },
-      {
-        "sector": "Education",
-        "rank1m": 63
-      },
-      {
-        "sector": "Restaurants",
+        "sector": "Electronic Manufacturing Services",
         "rank1m": 14
       },
       {
-        "sector": "Surgical Equipment & Robotics",
-        "rank1m": 33
-      },
-      {
-        "sector": "Environmental & Facilities Services",
-        "rank1m": 29
-      },
-      {
-        "sector": "Real Estate Investment and Services",
-        "rank1m": 36
-      },
-      {
-        "sector": "iGaming",
-        "rank1m": 75
-      },
-      {
-        "sector": "Credit Services",
-        "rank1m": 69
-      },
-      {
-        "sector": "IT Consulting",
-        "rank1m": 19
-      },
-      {
-        "sector": "Crypto",
-        "rank1m": 138
-      },
-      {
-        "sector": "Coal",
-        "rank1m": 115
-      },
-      {
-        "sector": "Household & Personal Products",
-        "rank1m": 32
-      },
-      {
-        "sector": "Auto Parts & Systems",
-        "rank1m": 57
-      },
-      {
-        "sector": "Space & Satellites",
-        "rank1m": 117
-      },
-      {
-        "sector": "Construction Materials",
-        "rank1m": 37
-      },
-      {
-        "sector": "Pollution & Treatment Controls",
-        "rank1m": 34
-      },
-      {
-        "sector": "Specialty Metals & Materials",
-        "rank1m": 53
-      },
-      {
-        "sector": "Shipping",
-        "rank1m": 55
-      },
-      {
-        "sector": "Airports & Air Services",
-        "rank1m": 92
-      },
-      {
-        "sector": "Healthcare Support Services",
-        "rank1m": 88
-      },
-      {
-        "sector": "Waste Management",
-        "rank1m": 64
-      },
-      {
-        "sector": "Home Improvement Retail",
-        "rank1m": 48
-      },
-      {
-        "sector": "Insurance Brokers",
-        "rank1m": 28
-      },
-      {
-        "sector": "Food Retail & Distribution",
-        "rank1m": 42
-      },
-      {
-        "sector": "Financial Data & Analytics",
-        "rank1m": 89
-      },
-      {
-        "sector": "Paints & Coatings",
-        "rank1m": 26
+        "sector": "China Auto Manufacturers",
+        "rank1m": 119
       },
       {
         "sector": "Network Semiconductors",
-        "rank1m": 123
-      },
-      {
-        "sector": "Oil & Gas Downstream & Refining",
-        "rank1m": 133
-      },
-      {
-        "sector": "Optical & Interconnect Components",
-        "rank1m": 97
-      },
-      {
-        "sector": "Fintech",
-        "rank1m": 79
-      },
-      {
-        "sector": "Industrial Equipment & Distribution & Tools",
-        "rank1m": 62
-      },
-      {
-        "sector": "Residential Construction",
-        "rank1m": 47
-      },
-      {
-        "sector": "Scientific & Technical Instruments",
-        "rank1m": 45
-      },
-      {
-        "sector": "Specialty Industrial Machinery",
-        "rank1m": 43
+        "rank1m": 32
       },
       {
         "sector": "Memory & Storage",
-        "rank1m": 110
-      },
-      {
-        "sector": "Packaging & Containers",
-        "rank1m": 60
-      },
-      {
-        "sector": "Auto Manufacturers",
-        "rank1m": 76
-      },
-      {
-        "sector": "Electronic Manufacturing Services",
-        "rank1m": 116
-      },
-      {
-        "sector": "Independent Power Producers",
-        "rank1m": 25
-      },
-      {
-        "sector": "Oil & Gas Midstream & Infrastructure",
-        "rank1m": 50
-      },
-      {
-        "sector": "Analog/Power Semiconductors",
-        "rank1m": 109
-      },
-      {
-        "sector": "Non-Alcoholic Beverages",
-        "rank1m": 51
-      },
-      {
-        "sector": "Logistics",
-        "rank1m": 23
-      },
-      {
-        "sector": "Alcoholic Beverages",
-        "rank1m": 58
-      },
-      {
-        "sector": "Banks",
-        "rank1m": 118
-      },
-      {
-        "sector": "Food Products & Ingredients",
-        "rank1m": 44
-      },
-      {
-        "sector": "Cloud & Data Infrastructure",
-        "rank1m": 49
-      },
-      {
-        "sector": "Drug Manufacturers",
-        "rank1m": 59
-      },
-      {
-        "sector": "Specialty Business Services",
-        "rank1m": 71
-      },
-      {
-        "sector": "General Merchandise & Discount Retail",
-        "rank1m": 84
-      },
-      {
-        "sector": "Gold & Silver",
-        "rank1m": 74
-      },
-      {
-        "sector": "Multi-Utilities",
-        "rank1m": 56
-      },
-      {
-        "sector": "Building Products",
-        "rank1m": 41
-      },
-      {
-        "sector": "Alumunium",
-        "rank1m": 126
-      },
-      {
-        "sector": "Bulk & Copper",
-        "rank1m": 128
-      },
-      {
-        "sector": "Gas Utilities",
-        "rank1m": 96
-      },
-      {
-        "sector": "Life Science Tools & Instruments",
-        "rank1m": 65
-      },
-      {
-        "sector": "Apparel and Accessories",
-        "rank1m": 103
-      },
-      {
-        "sector": "Rental & Leasing Services",
-        "rank1m": 73
-      },
-      {
-        "sector": "Biotechnology",
         "rank1m": 9
       },
       {
-        "sector": "Oil & Gas Integrated",
-        "rank1m": 112
+        "sector": "Ophthalmology Pharmaceuticals & Therapeutics",
+        "rank1m": 18
       },
       {
-        "sector": "Engineering & Construction",
-        "rank1m": 39
+        "sector": "Independent Power Producers",
+        "rank1m": 3
       },
       {
-        "sector": "Specialty P&C & Reinsurance",
-        "rank1m": 93
+        "sector": "Compute Semiconductors & IP",
+        "rank1m": 99
       },
       {
-        "sector": "Private Mortgage Insurance",
-        "rank1m": 105
+        "sector": "Network Equipment",
+        "rank1m": 13
       },
       {
-        "sector": "Private Credit",
-        "rank1m": 82
+        "sector": "BNPL",
+        "rank1m": 20
       },
       {
-        "sector": "Agriculture",
-        "rank1m": 108
+        "sector": "Obesity Pharmaceuticals & Therapeutics",
+        "rank1m": 5
       },
       {
-        "sector": "Software - Application",
-        "rank1m": 102
+        "sector": "Analog/Power Semiconductors",
+        "rank1m": 34
       },
       {
-        "sector": "Trucking",
-        "rank1m": 52
-      },
-      {
-        "sector": "Lithium",
-        "rank1m": 129
-      },
-      {
-        "sector": "Tobacco",
-        "rank1m": 87
-      },
-      {
-        "sector": "Capital Markets",
-        "rank1m": 121
-      },
-      {
-        "sector": "Solar",
-        "rank1m": 135
-      },
-      {
-        "sector": "Insurance - Property & Casualty",
-        "rank1m": 101
-      },
-      {
-        "sector": "Consumer Electronics",
-        "rank1m": 68
-      },
-      {
-        "sector": "Railroads",
-        "rank1m": 81
-      },
-      {
-        "sector": "Generic Pharmaceuticals",
-        "rank1m": 70
-      },
-      {
-        "sector": "Regional Banks",
-        "rank1m": 122
-      },
-      {
-        "sector": "Specialty Chemicals",
-        "rank1m": 85
-      },
-      {
-        "sector": "Quantum Computing",
+        "sector": "Life Science Tools & Instruments",
         "rank1m": 22
       },
       {
-        "sector": "IT & Electronic Components Distribution",
-        "rank1m": 111
-      },
-      {
-        "sector": "Electric Utilities",
-        "rank1m": 78
-      },
-      {
-        "sector": "Cosmetics",
-        "rank1m": 72
-      },
-      {
-        "sector": "Asset Management",
-        "rank1m": 98
-      },
-      {
-        "sector": "Electrical Equipment & Parts & Systems",
-        "rank1m": 91
-      },
-      {
-        "sector": "Liquid Biopsy",
-        "rank1m": 113
-      },
-      {
-        "sector": "Steel",
-        "rank1m": 104
-      },
-      {
-        "sector": "Immunology & Immunotherapy",
-        "rank1m": 8
-      },
-      {
-        "sector": "Semiconductor Manufacturing & Packaging",
-        "rank1m": 130
-      },
-      {
         "sector": "Contract Research Organizations (CROs)",
-        "rank1m": 77
+        "rank1m": 27
+      },
+      {
+        "sector": "Cloud & Data Infrastructure",
+        "rank1m": 6
+      },
+      {
+        "sector": "Optical & Interconnect Components",
+        "rank1m": 21
       },
       {
         "sector": "Semiconductor Equipment & Materials",
-        "rank1m": 132
+        "rank1m": 83
       },
       {
-        "sector": "Japan Banks",
-        "rank1m": 114
+        "sector": "Biotechnology",
+        "rank1m": 4
       },
       {
-        "sector": "Ophthalmology Pharmaceuticals & Therapeutics",
-        "rank1m": 90
+        "sector": "Liquid Biopsy",
+        "rank1m": 10
       },
       {
-        "sector": "mRNA & RNA Pharmaceuticals & Therapeutics",
-        "rank1m": 11
+        "sector": "Medical Devices",
+        "rank1m": 38
       },
       {
-        "sector": "Automation & Motion & Control",
-        "rank1m": 67
+        "sector": "Traditional Media & Content",
+        "rank1m": 40
       },
       {
-        "sector": "Farm & Heavy Construction Machinery",
-        "rank1m": 95
+        "sector": "Surgical Equipment & Robotics",
+        "rank1m": 37
       },
       {
-        "sector": "Oil & Gas Upstream E&P",
-        "rank1m": 124
+        "sector": "E-commerce Platform",
+        "rank1m": 28
+      },
+      {
+        "sector": "Airlines",
+        "rank1m": 46
+      },
+      {
+        "sector": "Solar",
+        "rank1m": 118
+      },
+      {
+        "sector": "Digital Media & Platforms",
+        "rank1m": 26
+      },
+      {
+        "sector": "China Internet Platforms",
+        "rank1m": 23
       },
       {
         "sector": "Cyber Security",
         "rank1m": 1
       },
       {
-        "sector": "Oil & Gas Equipment & Services",
-        "rank1m": 107
+        "sector": "Telecom Services",
+        "rank1m": 44
       },
       {
-        "sector": "Life, Health & Retirement Insurance",
-        "rank1m": 119
+        "sector": "Sports & Entertainment",
+        "rank1m": 12
       },
       {
-        "sector": "Mobility Platforms",
-        "rank1m": 120
+        "sector": "Water Utilities",
+        "rank1m": 25
+      },
+      {
+        "sector": "REITs",
+        "rank1m": 51
+      },
+      {
+        "sector": "Auto & Truck Dealerships",
+        "rank1m": 43
       },
       {
         "sector": "Developer Tools & Observability",
-        "rank1m": 100
+        "rank1m": 15
+      },
+      {
+        "sector": "Pharmaceutical Distribution",
+        "rank1m": 68
+      },
+      {
+        "sector": "Food Products & Ingredients",
+        "rank1m": 88
+      },
+      {
+        "sector": "Delivery Platform",
+        "rank1m": 103
       },
       {
         "sector": "AI Servers & Systems",
-        "rank1m": 127
+        "rank1m": 24
+      },
+      {
+        "sector": "Lithium",
+        "rank1m": 121
+      },
+      {
+        "sector": "Healthcare Support Services",
+        "rank1m": 94
+      },
+      {
+        "sector": "Education",
+        "rank1m": 87
+      },
+      {
+        "sector": "Engineering & Construction",
+        "rank1m": 30
       },
       {
         "sector": "Nuclear Energy & Uranium",
-        "rank1m": 136
+        "rank1m": 133
       },
       {
-        "sector": "Muscle & Neuromuscular Pharmaceuticals & Therapeutics",
-        "rank1m": 21
+        "sector": "AI Hyperscalers",
+        "rank1m": 73
+      },
+      {
+        "sector": "Auto Manufacturers",
+        "rank1m": 97
+      },
+      {
+        "sector": "Generic Pharmaceuticals",
+        "rank1m": 56
+      },
+      {
+        "sector": "OLED",
+        "rank1m": 109
+      },
+      {
+        "sector": "Electrical Equipment & Parts & Systems",
+        "rank1m": 33
+      },
+      {
+        "sector": "Scientific & Technical Instruments",
+        "rank1m": 36
+      },
+      {
+        "sector": "Immunology & Immunotherapy",
+        "rank1m": 8
+      },
+      {
+        "sector": "Non-Alcoholic Beverages",
+        "rank1m": 59
+      },
+      {
+        "sector": "Environmental & Facilities Services",
+        "rank1m": 57
+      },
+      {
+        "sector": "IT & Electronic Components Distribution",
+        "rank1m": 49
+      },
+      {
+        "sector": "Multi-Utilities",
+        "rank1m": 64
+      },
+      {
+        "sector": "Waste Management",
+        "rank1m": 85
+      },
+      {
+        "sector": "Private Mortgage Insurance",
+        "rank1m": 113
+      },
+      {
+        "sector": "Defense & Security",
+        "rank1m": 16
+      },
+      {
+        "sector": "Travel Services",
+        "rank1m": 48
+      },
+      {
+        "sector": "Pollution & Treatment Controls",
+        "rank1m": 42
+      },
+      {
+        "sector": "Airports & Air Services",
+        "rank1m": 110
+      },
+      {
+        "sector": "Semiconductor Manufacturing & Packaging",
+        "rank1m": 106
+      },
+      {
+        "sector": "Electric Utilities",
+        "rank1m": 70
+      },
+      {
+        "sector": "Agriculture",
+        "rank1m": 111
+      },
+      {
+        "sector": "HVAC, Air Controls",
+        "rank1m": 7
+      },
+      {
+        "sector": "Fintech",
+        "rank1m": 67
+      },
+      {
+        "sector": "Casino Resorts",
+        "rank1m": 81
+      },
+      {
+        "sector": "Household & Personal Products",
+        "rank1m": 61
+      },
+      {
+        "sector": "Specialty Business Services",
+        "rank1m": 89
+      },
+      {
+        "sector": "Oil & Gas Midstream & Infrastructure",
+        "rank1m": 53
+      },
+      {
+        "sector": "Specialty Retail",
+        "rank1m": 86
+      },
+      {
+        "sector": "Insurance Brokers",
+        "rank1m": 58
+      },
+      {
+        "sector": "Food Retail & Distribution",
+        "rank1m": 72
+      },
+      {
+        "sector": "Private Credit",
+        "rank1m": 101
+      },
+      {
+        "sector": "Alcoholic Beverages",
+        "rank1m": 104
+      },
+      {
+        "sector": "Specialty Industrial Machinery",
+        "rank1m": 47
+      },
+      {
+        "sector": "Lodging",
+        "rank1m": 66
+      },
+      {
+        "sector": "Financial Data & Analytics",
+        "rank1m": 77
+      },
+      {
+        "sector": "Credit Services",
+        "rank1m": 95
+      },
+      {
+        "sector": "Specialty P&C & Reinsurance",
+        "rank1m": 117
+      },
+      {
+        "sector": "Coal",
+        "rank1m": 122
+      },
+      {
+        "sector": "General Merchandise & Discount Retail",
+        "rank1m": 114
+      },
+      {
+        "sector": "Restaurants",
+        "rank1m": 50
+      },
+      {
+        "sector": "Tobacco",
+        "rank1m": 96
+      },
+      {
+        "sector": "Specialty Metals & Materials",
+        "rank1m": 35
+      },
+      {
+        "sector": "Industrial Equipment & Distribution & Tools",
+        "rank1m": 65
+      },
+      {
+        "sector": "Logistics",
+        "rank1m": 54
+      },
+      {
+        "sector": "Electronic Gaming & Multimedia",
+        "rank1m": 11
+      },
+      {
+        "sector": "Insurance - Property & Casualty",
+        "rank1m": 115
+      },
+      {
+        "sector": "Aerospace & Aviation",
+        "rank1m": 55
+      },
+      {
+        "sector": "Drug Manufacturers",
+        "rank1m": 82
+      },
+      {
+        "sector": "Specialty Chemicals",
+        "rank1m": 76
+      },
+      {
+        "sector": "Space & Satellites",
+        "rank1m": 79
+      },
+      {
+        "sector": "Stock & Derivatives Exchanges",
+        "rank1m": 39
+      },
+      {
+        "sector": "Automation & Motion & Control",
+        "rank1m": 45
+      },
+      {
+        "sector": "iGaming",
+        "rank1m": 52
+      },
+      {
+        "sector": "Apparel and Accessories",
+        "rank1m": 116
+      },
+      {
+        "sector": "Financial Brokerage",
+        "rank1m": 71
+      },
+      {
+        "sector": "Railroads",
+        "rank1m": 105
       },
       {
         "sector": "Neo-Cloud & Hosting",
-        "rank1m": 137
+        "rank1m": 125
       },
       {
-        "sector": "Basic Chemicals",
+        "sector": "Muscle & Neuromuscular Pharmaceuticals & Therapeutics",
+        "rank1m": 19
+      },
+      {
+        "sector": "Software - Application",
+        "rank1m": 107
+      },
+      {
+        "sector": "Gas Utilities",
+        "rank1m": 120
+      },
+      {
+        "sector": "Packaging & Containers",
+        "rank1m": 91
+      },
+      {
+        "sector": "Quantum Computing",
+        "rank1m": 2
+      },
+      {
+        "sector": "Cruise Lines",
+        "rank1m": 31
+      },
+      {
+        "sector": "Mobility Platforms",
         "rank1m": 134
       },
       {
+        "sector": "Regional Banks",
+        "rank1m": 132
+      },
+      {
+        "sector": "Paints & Coatings",
+        "rank1m": 62
+      },
+      {
+        "sector": "Capital Markets",
+        "rank1m": 128
+      },
+      {
+        "sector": "Asset Management",
+        "rank1m": 100
+      },
+      {
+        "sector": "Auto Parts & Systems",
+        "rank1m": 102
+      },
+      {
+        "sector": "Banks",
+        "rank1m": 126
+      },
+      {
+        "sector": "Farm & Heavy Construction Machinery",
+        "rank1m": 84
+      },
+      {
+        "sector": "Home Improvement Retail",
+        "rank1m": 69
+      },
+      {
+        "sector": "Advertising Agencies",
+        "rank1m": 41
+      },
+      {
+        "sector": "Oil & Gas Integrated",
+        "rank1m": 124
+      },
+      {
+        "sector": "Consumer Electronics",
+        "rank1m": 80
+      },
+      {
+        "sector": "Oil & Gas Downstream & Refining",
+        "rank1m": 135
+      },
+      {
+        "sector": "Rental & Leasing Services",
+        "rank1m": 74
+      },
+      {
+        "sector": "Real Estate Investment and Services",
+        "rank1m": 75
+      },
+      {
+        "sector": "Trucking",
+        "rank1m": 108
+      },
+      {
+        "sector": "IT Consulting",
+        "rank1m": 29
+      },
+      {
+        "sector": "Japan Banks",
+        "rank1m": 123
+      },
+      {
+        "sector": "Steel",
+        "rank1m": 78
+      },
+      {
+        "sector": "Building Products",
+        "rank1m": 92
+      },
+      {
+        "sector": "Alumunium",
+        "rank1m": 130
+      },
+      {
+        "sector": "Shipping",
+        "rank1m": 60
+      },
+      {
+        "sector": "mRNA & RNA Pharmaceuticals & Therapeutics",
+        "rank1m": 17
+      },
+      {
+        "sector": "Cosmetics",
+        "rank1m": 93
+      },
+      {
+        "sector": "Life, Health & Retirement Insurance",
+        "rank1m": 127
+      },
+      {
+        "sector": "Construction Materials",
+        "rank1m": 63
+      },
+      {
+        "sector": "Oil & Gas Equipment & Services",
+        "rank1m": 90
+      },
+      {
+        "sector": "Bulk & Copper",
+        "rank1m": 129
+      },
+      {
+        "sector": "Residential Construction",
+        "rank1m": 112
+      },
+      {
+        "sector": "Gold & Silver",
+        "rank1m": 98
+      },
+      {
+        "sector": "Oil & Gas Upstream E&P",
+        "rank1m": 131
+      },
+      {
+        "sector": "Basic Chemicals",
+        "rank1m": 136
+      },
+      {
+        "sector": "Crypto",
+        "rank1m": 138
+      },
+      {
         "sector": "Rare Earth Elements",
-        "rank1m": 125
+        "rank1m": 137
       }
     ]
   }
